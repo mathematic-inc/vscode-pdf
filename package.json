@@ -107,7 +107,7 @@
   ],
   "devDependencies": {
     "@types/node": "26.6.11",
-    "@types/vscode": "1.146.0",
+    "@types/vscode": "1.150.0",
     "@vscode/vsce": "^4.1.1",
     "tsup": "^9.0.0",
     "typescript": "^7.0.2"
